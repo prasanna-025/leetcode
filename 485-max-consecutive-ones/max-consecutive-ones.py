@@ -6,12 +6,10 @@ class Solution:
         maxe=0
 
         for i in nums:
-            if i==1:
+            if i!=0:
                 current+=1
+                maxe=max(maxe,current)
             else:
                 current=0
-            maxe=max(current,maxe)
-                
-        return  maxe
+        return maxe
 
-       
