@@ -4,8 +4,9 @@ class Solution(object):
         first=prices[0]
 
         for i in range(1,len(prices)):
-            if first>prices[i]:
+            if prices[i]<first:
                 first=prices[i]
-            
             result=max(result,prices[i]-first)
         return result
+
+
